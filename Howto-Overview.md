@@ -7,8 +7,7 @@ These are made with threaded rod so that they clear the gauge cluster with plent
 ![gauge clearance photo](https://raw.githubusercontent.com/abhworthington/ducatifairingstay/master/pictures/gauge%20clearance.jpg)
 
 The longer M5-0.8 screws go through the windshield mounts as before, and the upper mount gets sandwiched between that and the washer/locknut combo. (Use a real locknut, not the jamnut used for prototyping in the photo.)
-![upper mount photo]
-(https://raw.githubusercontent.com/abhworthington/ducatifairingstay/master/pictures/fairing%20overview2.jpg)
+![upper mount photo](https://raw.githubusercontent.com/abhworthington/ducatifairingstay/master/pictures/fairing%20overview2.jpg)
 
 Adjust the length to support the windshield, bolt the lower mount on to the fairing stay, and tighten the lower jamnut to secure the assembly. If you've done everything correctly, you should end up with something which looks like this:
 ![a picture of the finished fairing stays](https://raw.githubusercontent.com/abhworthington/ducatifairingstay/master/pictures/finishedstays.jpg)
